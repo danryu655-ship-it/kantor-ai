@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kantor AI — Kantor 3D</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>🏢 Kantor AI</h1>
+    <p>Tim 3 agen — Raka · Sekar · Lita — laporan langsung dari meja mereka.</p>
+  </div>
+  <div class="clock">
+    <span id="updated">Memuat status…</span>
+    <span class="live-dot" title="Diperbarui otomatis tiap 5 detik">● LIVE</span>
+  </div>
+</header>
+
+<main>
+  <section class="room-wrap" aria-label="Ruangan kantor 3D">
+    <div class="room">
+      <div class="floor"></div>
+      <div class="rug"></div>
+      <div class="desk" id="desk-raka" style="--x: 18%; --y: 22%;">
+        <div class="monitor"></div>
+        <div class="avatar">🔍</div>
+        <div class="name">Raka <span class="role">Riset</span></div>
+        <div class="pill" data-agent="raka">idle</div>
+      </div>
+      <div class="desk" id="desk-sekar" style="--x: 52%; --y: 42%;">
+        <div class="monitor"></div>
+        <div class="avatar">✍️</div>
+        <div class="name">Sekar <span class="role">Naskah</span></div>
+        <div class="pill" data-agent="sekar">idle</div>
+      </div>
+      <div class="desk" id="desk-lita" style="--x: 18%; --y: 62%;">
+        <div class="monitor"></div>
+        <div class="avatar">🗓️</div>
+        <div class="name">Lita <span class="role">Jadwal</span></div>
+        <div class="pill" data-agent="lita">idle</div>
+      </div>
+      <div class="plant">🪴</div>
+      <div class="board">📌 PAPAN<br>LAPORAN</div>
+    </div>
+    <p class="hint">Meja menyala hijau saat agen sedang bekerja, biru saat selesai.</p>
+  </section>
+
+  <section class="side">
+    <div class="card">
+      <h2>Status Tim</h2>
+      <ul id="status-list" class="status-list">
+        <li>Memuat…</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Papan Laporan</h2>
+      <ul id="report-list" class="report-list">
+        <li>Memuat…</li>
+      </ul>
+      <p class="note">Laporan ditulis agen ke folder <code>laporan/</code>. Buka filenya
+      langsung di repo untuk membaca versi lengkap.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Kantor AI v1.0.0 — Antigravity CLI (`agy`) · Paket gratis ·
+  <code>npm run dev</code> di folder <code>kantor-3d</code> untuk menjalankan kantor ini.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
